@@ -26,7 +26,6 @@ $ brew install --cask "https://raw.githubusercontent.com/owenvoke/homebrew-tap/m
 
 ## Available Formulae
 
-- [IntelliJ HTTP](https://blog.jetbrains.com/idea/2022/12/http-client-cli-run-requests-and-tests-on-ci) ([source](./Formula/ijhttp.rb))
 - [Laracon Schedule](https://github.com/nunomaduro/laracon-schedule) ([source](./Formula/laracon-schedule.rb))
 - [Rugby Schedule](https://github.com/owenvoke/rugby-schedule) ([source](./Formula/rugby-schedule.rb))
 - [Takeout](https://github.com/tighten/takeout) ([source](./Formula/takeout.rb))
@@ -37,6 +36,7 @@ $ brew install --cask "https://raw.githubusercontent.com/owenvoke/homebrew-tap/m
 - ~~[HELO](https://usehelo.com) ([source](https://github.com/owenvoke/homebrew-tap/blob/08b4dc671f97b4887d082bed528d9900cc007030/Casks/helo.rb))~~ (Moved to [Homebrew Core](https://formulae.brew.sh/cask/helo))
 - ~~[Iconset](https://iconset.io) ([source](https://github.com/owenvoke/homebrew-tap/blob/4ff05febaad6cac21e448140fd0787dacd1cee73/Casks/iconset.rb))~~ (Moved to [Homebrew Core](https://formulae.brew.sh/cask/iconset))
 - ~~[Instatus Out](https://instatus.com/out) ([source](https://github.com/owenvoke/homebrew-tap/blob/a1df9f6d57dfbb3e8e7c6483af7c437613bf45af/Casks/instatus-out.rb))~~ (Moved to [Homebrew Core](https://formulae.brew.sh/cask/instatus-out))
+- ~~[IntelliJ HTTP](https://blog.jetbrains.com/idea/2022/12/http-client-cli-run-requests-and-tests-on-ci) ([source](https://github.com/owenvoke/homebrew-tap/blob/7555317405bf2a7ea6d977e79c5109381bb6e8f1/Formula/ijhttp.rb))~~ (Moved to [Homebrew Core](https://formulae.brew.sh/cask/ijhttp))
 - ~~[Invoker](https://invoker.dev) ([source](https://github.com/owenvoke/homebrew-tap/blob/5113f4424d0dd7e39289cdf005a25d1846cc9fc2/Casks/invoker.rb))~~ (Moved to [Homebrew Core](https://formulae.brew.sh/cask/invoker))
 - ~~[Oh Dear CLI](https://github.com/ohdearapp/ohdear-cli) ([source](https://github.com/owenvoke/homebrew-tap/blob/370f98ec1e0f7e4f488146a1b2c06fa22d78209c/Formula/ohdear-cli.rb))~~ (Moved to [Homebrew Core](https://formulae.brew.sh/formula/ohdear-cli))
 - ~~[Tea](https://gitea.com/gitea/tea) ([source](https://github.com/owenvoke/homebrew-tap/blob/afbf3403b8c95819c7aa7472a30465bbfe11bbd1/Formula/tea.rb))~~ (Moved to [Homebrew Core](https://formulae.brew.sh/formula/tea))
