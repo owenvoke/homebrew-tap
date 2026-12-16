@@ -7,11 +7,6 @@ class Lambo < Formula
 
   deprecate! date: "2026-02-21", because: :deprecated_upstream
 
-  livecheck do
-    url :stable
-    regex(/^v?(\d+(?:\.\d+)+)$/i)
-  end
-
   depends_on "php"
 
   def install

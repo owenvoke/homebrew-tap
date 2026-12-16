@@ -5,11 +5,6 @@ class LocalPhpSecurityChecker < Formula
 
   deprecate! date: "2024-08-02", because: :deprecated_upstream
 
-  livecheck do
-    url :stable
-    regex(/^v?(\d+(?:\.\d+)+)$/i)
-  end
-
   if Hardware::CPU.arm?
     sha256 "31753d681c0c67a673aac71c68da18401fe87aa8cf2097f98e91696e127a8186"
     url "https://github.com/fabpot/local-php-security-checker/releases/download/v2.1.3/local-php-security-checker_darwin_arm64",

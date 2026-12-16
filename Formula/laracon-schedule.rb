@@ -5,10 +5,7 @@ class LaraconSchedule < Formula
   sha256 "1816907f9b71e2e334ef7a902a113cfba9290e1c50f7791be5234e9db50d587b"
   license "MIT"
 
-  livecheck do
-    url :stable
-    regex(/^v?(\d+(?:\.\d+)+)$/i)
-  end
+  deprecate! date: "2022-09-12", because: :deprecated_upstream
 
   depends_on "php"
 
