@@ -3,6 +3,8 @@ class LocalPhpSecurityChecker < Formula
   homepage "https://github.com/fabpot/local-php-security-checker"
   version "2.1.3"
 
+  deprecate! date: "2024-08-02", because: :deprecated_upstream
+
   livecheck do
     url :stable
     regex(/^v?(\d+(?:\.\d+)+)$/i)
