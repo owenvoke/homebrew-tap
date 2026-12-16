@@ -1,8 +1,8 @@
 class Takeout < Formula
   desc "Docker-based development-only dependency manager"
   homepage "https://github.com/tighten/takeout"
-  url "https://github.com/tighten/takeout/raw/v3.2.0/builds/takeout"
-  sha256 "967288bd55f69ad3167c2d962480daff7999c6f9d87af7597461774f82d36b90"
+  url "https://github.com/tighten/takeout/raw/v3.2.1/builds/takeout"
+  sha256 "ec395fb9d9f641465a882e380e93ebedd4d21c3f747417c07ea11816d3089aad"
   license "MIT"
 
   livecheck do
